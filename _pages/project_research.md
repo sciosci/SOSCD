@@ -12,6 +12,7 @@ toc: true
 <h2 id="funding-sources">Funding sources</h2>
 <p>Our research has been supported by the following organizations and programs.</p>
 <ul class="funding-list">
+<li><time>2026–present</time><div><h3>Department of Computer Science, CU Boulder</h3><p>Seed funding for the Center for AI in Knowledge Institutions (AIKI)</p></div></li>
 <li><time>2024–2027</time><div><h3>National Science Foundation</h3><p>The impact of socioeconomic diversity on science and innovation</p></div></li>
 <li><time>2024–2025</time><div><h3>Venture Partners at CU Boulder &amp; OEDIT Advanced Industries Program</h3><p>ReviewerZero.ai—An artificial intelligence technology suite to ensure research integrity in scientific publications</p></div></li>
 <li><time>2020–2023</time><div><h3>Sloan Foundation</h3><p>Does Government Funding Change What You Do? The Effects of Funding on the Direction and Impact of Academic Energy Research</p></div></li>
