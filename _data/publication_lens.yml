@@ -407,6 +407,15 @@ kusumegi2026dissecting:
   venue: Scientometrics
   topics:
   - ecosystem
+meguimtsop2026misconduct:
+  title: 'Why Do LLMs Help with Scientific Misconduct Requests and What to Do About
+    It?: Increasing the Trustworthiness of AI for Science'
+  authors_short: Almene De Meran Meguimtsop, Daniel E. Acuna
+  year_label: 2026 · Preprint / working paper
+  venue: arXiv preprint arXiv:2611.25492
+  topics:
+  - integrity
+  - discovery
 meguimtsop2026sciintbench:
   title: 'SciIntBench: Measuring LLM Compliance with Research Integrity Norms Under
     Adversarial Framing'

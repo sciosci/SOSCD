@@ -289,6 +289,10 @@ papers:
   kusumegi2026dissecting:
     topics: [ecosystem]
     tags: [diversity, collaboration, careers]
+  meguimtsop2026misconduct:
+    format: preprint
+    topics: [integrity, discovery]
+    tags: [responsible-ai, language-models]
   meguimtsop2026sciintbench:
     format: preprint
     topics: [integrity, discovery]
