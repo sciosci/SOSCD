@@ -4,20 +4,23 @@ on:
   push:
     branches:
     - master
+  pull_request:
+    branches:
+    - master
 
 jobs:
   build:
     runs-on: ubuntu-latest
     steps:
     - name: Checkout
-      uses: actions/checkout@v3
+      uses: actions/checkout@v7
       with:
-        ref: master
+        ref: ${{ github.event_name == 'push' && 'master' || '' }}
         fetch-depth: 0
-    - name: Set up Ruby 3.0
+    - name: Set up Ruby 4.0
       uses: ruby/setup-ruby@v1
       with:
-        ruby-version: '3.0'
+        ruby-version: '4.0'
     - name: Build Jekyll site
       env:
         GITHUB_TOKEN: ${{secrets.GITHUB_TOKEN}}
@@ -35,7 +38,9 @@ jobs:
         bundle exec ruby tests/publication_catalog_test.rb
         node --test tests/*.test.cjs
         bundle exec ruby tests/seo_test.rb
-        if [[ -n $(git status --porcelain) ]]; then
+        if [[ "${GITHUB_EVENT_NAME}" != "push" ]]; then
+          echo "Pull request build: skipping commit of generated files."
+        elif [[ -n $(git status --porcelain) ]]; then
           echo "Changes detected. Committing and pushing changes."
           git add .
           git commit -m 'Generating News and Publications page'
@@ -45,6 +50,7 @@ jobs:
         fi
         cp CNAME _site/CNAME
     - name: Deploy
+      if: github.event_name == 'push'
       env:
         GITHUB_TOKEN: ${{secrets.GITHUB_TOKEN}}
       run: |

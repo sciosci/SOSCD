@@ -1,5 +1,5 @@
 require 'yaml'
-require 'cgi'
+require 'cgi/escape'
 require 'digest'
 require 'date'
 
