@@ -8,6 +8,12 @@ on:
     branches:
     - master
 
+# Queue master deploys so two back-to-back pushes never race to push to
+# master/gh-pages; a newer PR push cancels that PR's older check run.
+concurrency:
+  group: ${{ github.event_name == 'push' && 'deploy-master' || format('pr-{0}', github.ref) }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+
 jobs:
   build:
     runs-on: ubuntu-latest
