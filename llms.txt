@@ -10,7 +10,7 @@
 - [Cognition and methods](https://scienceofscience.org/research/cognition-methods/): Earlier research and methodological foundations.
 
 ## Publications and resources
-- [Publication archive](https://scienceofscience.org/publications/): 70 works from 2008 onward, with overlapping topics and tags.
+- [Publication archive](https://scienceofscience.org/publications/): 71 works from 2008 onward, with overlapping topics and tags.
 - [Publication metadata](https://scienceofscience.org/publications.json): JSON records with ordered authors, dates, publication status, identifiers, and resource links.
 - [BibTeX catalog](https://scienceofscience.org/publications.bib): Bibliographic records for reference managers.
 - [Resource directory](https://scienceofscience.org/resources/): Code, data, citations, and feeds.

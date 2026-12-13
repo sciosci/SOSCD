@@ -211,13 +211,34 @@
     at <a href="https://2026.aaclnet.org/">AACL-IJCNLP 2026</a>
   id: 1d1a9f478486cdfa
   updated_at: '2026-09-07T17:58:52-06:00'
+- date: November 19, 2026
+  description: 'New preprint by Almene and Daniel: <a href="https://arxiv.org/abs/2611.25492">Why
+    Do LLMs Help with Scientific Misconduct Requests and What to Do About It? Increasing
+    the Trustworthiness of AI for Science</a>'
+  id: 71dafec2528c85f5
+  updated_at: '2026-12-12T21:45:00-07:00'
+- date: November 5, 2026
+  description: <em>Assessments of Credibility in the Social and Behavioral Sciences</em>
+    (Abatayo et al., with Daniel), a large multi-team collaboration, has been conditionally
+    accepted in <a href="https://www.nature.com/ncomms/">Nature Communications</a>.
+    Read the <a href="https://osf.io/preprints/metaarxiv/7u58q_v1">preprint</a>
+  id: 3c3ce3741440f195
+  updated_at: '2026-12-12T21:30:00-07:00'
 - date: September 28, 2026
-  description: 'Daniel will deliver a keynote, <em>AI vs. AI: Guarding the Scientific
+  description: 'Daniel delivered a keynote, <em>AI vs. AI: Guarding the Scientific
     Record Against Fabrication, Manipulation, and Machine-Authored Content</em>, in
     the Ethics &amp; Governance in AI for Science track of <a href="https://ai4scikorea.org">AI4Sci
     Korea 2026</a>, Seoul, South Korea (September 28 – October 1, 2026)'
   id: ce2cb216c4c4f8da
-  updated_at: '2026-09-07T17:58:52-06:00'
+  updated_at: '2026-12-12T21:30:00-07:00'
+- date: September 2026
+  description: Daniel is the founding director of the <a href="https://aiki.colorado.edu/">Center
+    for AI in Knowledge Institutions (AIKI)</a> in CU Boulder's Department of Computer
+    Science. AIKI studies AI and the institutions that create, share, and evaluate
+    knowledge, across education, journalism, healthcare, and culture. The center launched
+    with $250,000 in inaugural funding from the Department of Computer Science
+  id: 3ce1c1358046300b
+  updated_at: '2026-12-12T21:45:00-07:00'
 - date: August 2026
   description: '<em>Dissecting the gender divide: authorship and acknowledgment in
     scientific publications</em> (Keigo Kusumegi, Daniel, and Yukie Sano) is published
@@ -414,10 +435,10 @@
   id: a3505393009f7ad4
   updated_at: '2026-09-07T17:58:52-06:00'
 - date: June 26-28, 2023
-  description: Daniel will be program committee co-chair for the <a href="https://www.icssi.org/">International
+  description: Daniel served as program committee co-chair for the <a href="https://www.icssi.org/">International
     Conference on Science of Science and Innovation</a>
   id: 6cea2d8bb22f76e3
-  updated_at: '2026-09-07T17:58:52-06:00'
+  updated_at: '2026-12-12T21:30:00-07:00'
 - date: April 21, 2023
   description: Daniel <a href="https://siliconflatirons.org/events/exploring-generative-ai-and-law/">participated
     on a panel on Law and Generative AI</a>
@@ -435,21 +456,21 @@
   updated_at: '2026-09-07T17:58:52-06:00'
 2022:
 - date: August 22, 2022
-  description: Daniel will present his work on large scale nearest neighbor search
-    during the Ray Summit Meetup, part of <a href="https://www.anyscale.com/ray-summit-2022">Ray
+  description: Daniel presented his work on large-scale nearest neighbor search during
+    the Ray Summit Meetup, part of <a href="https://www.anyscale.com/ray-summit-2022">Ray
     Summit 2022</a>
   id: 3ab97d25fabea528
-  updated_at: '2026-09-07T17:58:52-06:00'
+  updated_at: '2026-12-12T21:30:00-07:00'
 - date: August 14-18, 2022
   description: Workshop on <a href="http://124.70.200.79:8199/DDSoS-KDD-2022/index.html">Data-Driven
     Science of Science at KDD 2022</a>
   id: 259c10fe090e94d0
   updated_at: '2026-09-07T17:58:52-06:00'
 - date: August 1-12, 2022
-  description: Science of Science Summer School (S4) 2022! Virtual. <a href="https://s4.scienceofscience.org">Apply
-    now!</a>
+  description: Science of Science Summer School (S4) 2022! Virtual. <a href="https://s4.scienceofscience.org">Learn
+    more</a>
   id: f6fdabfe53dbe4d6
-  updated_at: '2026-09-07T17:58:52-06:00'
+  updated_at: '2026-12-12T21:30:00-07:00'
 - date: June 11, 2022
   description: Invited talk at International Conference on Data Intelligence & Information
     Service Development, organized by <a href="http://www.tjnu.edu.cn/info/1084/9530.htm">Tianjin
@@ -457,38 +478,38 @@
   id: e97b3708d659a158
   updated_at: '2026-09-07T17:58:52-06:00'
 - date: May, 2022
-  description: Daniel Acuna will be a member of the <a href="https://www.acm.org/diversity-inclusion">ACM
+  description: Daniel Acuna joined the <a href="https://www.acm.org/diversity-inclusion">ACM
     DEI Council</a>, leading the focus on improving data-driven bias detection and
     awareness in peer review.
   id: 41e016d14af60403
-  updated_at: '2026-09-07T17:58:52-06:00'
+  updated_at: '2026-12-12T21:30:00-07:00'
 - date: May, 2022
   description: Daniel Acuna has been promoted to Associate Professor with Tenure!
   id: 9c4ee9be512d5c2a
   updated_at: '2026-09-07T17:58:52-06:00'
 2021:
 - date: November 18, 2021
-  description: Daniel Acuna is presenting at the <a href="https://fpf.org/">Future
-    Privacy Forum</a> on "Promoting Responsible Research Data Access" (Virtual, by
-    invitation only)
+  description: Daniel Acuna presented at the <a href="https://fpf.org/">Future Privacy
+    Forum</a> on "Promoting Responsible Research Data Access" (Virtual, by invitation
+    only)
   id: 0db3e3d5333e7cfd
-  updated_at: '2026-09-07T17:58:52-06:00'
+  updated_at: '2026-12-12T21:30:00-07:00'
 - date: October 2021
   description: Nanjing University awarded visiting scholar alumni Tong Zeng a <a href="https://im.nju.edu.cn/46/a3/c13249a542371/page.htm">research
     excellence award for high productivity</a> for his work during his visit to SOS+CD!
   id: 0edc9f166be12c45
   updated_at: '2026-09-07T17:58:52-06:00'
 - date: September 2021
-  description: Postdoctoral alumni <a href="http://qke.github.io/">Qing Ke</a> joins
+  description: Postdoctoral alumnus <a href="http://qke.github.io/">Qing Ke</a> joins
     the Department of Data Science at the City University of Hong Kong!
   id: 3d30ae1ceb3a7df3
-  updated_at: '2026-09-07T17:58:52-06:00'
+  updated_at: '2026-12-12T21:30:00-07:00'
 - date: July 26 - August 6, 2021
-  description: Postdoctoral alumni <a href="/s4/">Science of Science Summer School
-    (S4) 2021</a> with 50+ mentees and 12+ mentors finished successfully!; <a href="https://s4.scienceofscience.org/announcement/microgrants">six
+  description: <a href="/s4/">Science of Science Summer School (S4) 2021</a> with
+    50+ mentees and 12+ mentors finished successfully!; <a href="https://s4.scienceofscience.org/announcement/microgrants">six
     micro-grants announced</a>
   id: 2761c3cfbd339a0b
-  updated_at: '2026-09-07T17:58:52-06:00'
+  updated_at: '2026-12-12T21:30:00-07:00'
 - date: June 23, 2021
   description: Daniel Acuna appeared in a <a href="https://www.newyorker.com/science/elements/how-a-sharp-eyed-scientist-became-biologys-image-detective">The
     New Yorker article</a>

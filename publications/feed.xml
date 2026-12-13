@@ -9,6 +9,18 @@
   <author><name>SOS+CD Lab</name></author>
   
   <entry>
+    <id>https://scienceofscience.org/publications/#meguimtsop2026misconduct</id>
+    <title>Why Do LLMs Help with Scientific Misconduct Requests and What to Do About It?: Increasing the Trustworthiness of AI for Science</title>
+    <link href="https://scienceofscience.org/publications/#meguimtsop2026misconduct"/>
+    <link href="https://arxiv.org/abs/2611.25492" rel="related"/>
+    <updated>2026-09-07T23:57:57+00:00</updated>
+    <published>2026-11-19T00:00:00+00:00</published>
+    <author><name>Almene De Meran Meguimtsop</name></author><author><name>Daniel E. Acuna</name></author>
+    <summary>2026 · Preprint / working paper. arXiv preprint arXiv:2611.25492. Almene De Meran Meguimtsop, Daniel E. Acuna (2026). Why Do LLMs Help with Scientific Misconduct Requests and What to Do About It?: Increasing the Trustworthiness of AI for Science. arXiv preprint arXiv:2611.25492. https://doi.org/10.48550/arXiv.2611.25492</summary>
+    <category term="integrity" label="Research integrity"/><category term="discovery" label="Peer review &amp; discovery"/>
+  </entry>
+  
+  <entry>
     <id>https://scienceofscience.org/publications/#kusumegi2026dissecting</id>
     <title>Dissecting the gender divide: authorship and acknowledgment in scientific publications</title>
     <link href="https://scienceofscience.org/publications/gender-authorship-acknowledgment/"/>
