@@ -9,7 +9,7 @@ topics:
     - integrity
     - research integrity
     - scientific integrity
-    count: 18
+    count: 19
   discovery:
     label: Peer review & discovery
     short_label: Discovery
@@ -20,7 +20,7 @@ topics:
     - computational discovery
     - peer review and discovery
     - peer review and computational discovery
-    count: 24
+    count: 25
   ecosystem:
     label: Science of science
     short_label: Ecosystem
@@ -153,7 +153,7 @@ tags:
     - llms
     - large language models
     - generative ai
-    count: 4
+    count: 5
   mentorship:
     label: Mentorship
     aliases:
@@ -261,7 +261,7 @@ tags:
     - responsible ai
     - research misconduct
     - responsible conduct of research
-    count: 2
+    count: 3
   review-bias:
     label: Review bias
     aliases:

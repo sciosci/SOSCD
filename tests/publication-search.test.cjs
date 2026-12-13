@@ -12,7 +12,7 @@ const records = Object.values(source.index).map(record => ({...record,
 }));
 const match = createQueryMatcher(source.facets);
 const keys = query => records.filter(match(query)).map(record => record.key).sort();
-const integrity = ['meguimtsop2026sciintbench', 'zhou2026widespread', 'acuna2022predicting',
+const integrity = ['meguimtsop2026misconduct', 'meguimtsop2026sciintbench', 'zhou2026widespread', 'acuna2022predicting',
   'zhuang2025estimating', 'zhuang2023computational', 'acuna2022', 'zhuangacuna2021',
   'zeng2020modeling', 'zhuangacuna2020', 'liangacuna2020', 'liang2020don', 'zeng2019dead',
   'acuna2018bioscience', 'teplitskiy2018sociology', 'xiang2020tampering', 'acuna2020nullmodel',
@@ -26,7 +26,7 @@ test('integrity includes papers whose titles do not contain integrity', () => {
 });
 test('combined discovery label means the complete broad topic', () => {
   const expected = records.filter(record => record.topics.includes('discovery')).map(record => record.key).sort();
-  assert.equal(expected.length, 24);
+  assert.equal(expected.length, 25);
   for (const label of ['peer review & discovery','Peer-review and computational discovery','discovery']) {
     assert.deepEqual(keys(label), expected);
   }
@@ -57,8 +57,8 @@ test('title phrases are not swallowed by ambiguous topic words', () => {
 });
 test('accent normalization, empty search, and unmatched search', () => {
   assert.deepEqual(keys('Acuña'), keys('Acuna'));
-  assert.equal(keys('').length, 70);
-  assert.equal(keys('   ').length, 70);
+  assert.equal(keys('').length, 71);
+  assert.equal(keys('   ').length, 71);
   assert.equal(keys('no-such-publication-xyz123').length, 0);
 });
 

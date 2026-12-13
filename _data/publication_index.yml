@@ -3220,6 +3220,60 @@ kusumegi2026dissecting:
       doi = {10.1007/s11192-026-05712-z},
       url = {https://doi.org/10.1007/s11192-026-05712-z}
     }
+meguimtsop2026misconduct:
+  key: meguimtsop2026misconduct
+  title: 'Why Do LLMs Help with Scientific Misconduct Requests and What to Do About
+    It?: Increasing the Trustworthiness of AI for Science'
+  alternate_title: ''
+  authors: Almene De Meran Meguimtsop, Daniel E. Acuna
+  author_list:
+  - name: Almene De Meran Meguimtsop
+    given: Almene De Meran
+    family: Meguimtsop
+  - name: Daniel E. Acuna
+    given: Daniel E.
+    family: Acuna
+  authors_short: Almene De Meran Meguimtsop, Daniel E. Acuna
+  year: '2026'
+  year_label: 2026 · Preprint / working paper
+  format: preprint
+  format_label: Preprint / working paper
+  venue: arXiv preprint arXiv:2611.25492
+  topics:
+  - integrity
+  - discovery
+  tags:
+  - responsible-ai
+  - language-models
+  doi: 10.48550/arXiv.2611.25492
+  publication_date: '2026-11-19'
+  volume: ''
+  issue: ''
+  pages: ''
+  publisher: ''
+  url: https://arxiv.org/abs/2611.25492
+  page_path:
+  bibtex_path: "/publications/citations/meguimtsop2026misconduct.bib"
+  summary:
+  abstract:
+  abstract_license:
+  reviewed_at:
+  resources:
+  - type: pdf
+    url: https://arxiv.org/pdf/2611.25492
+  citation: 'Almene De Meran Meguimtsop, Daniel E. Acuna (2026). Why Do LLMs Help
+    with Scientific Misconduct Requests and What to Do About It?: Increasing the Trustworthiness
+    of AI for Science. arXiv preprint arXiv:2611.25492. https://doi.org/10.48550/arXiv.2611.25492'
+  bibtex: |
+    @article{meguimtsop2026misconduct,
+      title = {Why Do LLMs Help with Scientific Misconduct Requests and What to Do About It?: Increasing the Trustworthiness of AI for Science},
+      author = {Meguimtsop, Almene De Meran and Acuna, Daniel E.},
+      year = {2026},
+      publication_date = {2026-11-19},
+      journal = {arXiv preprint arXiv:2611.25492},
+      doi = {10.48550/arXiv.2611.25492},
+      url = {https://arxiv.org/abs/2611.25492}
+    }
 meguimtsop2026sciintbench:
   key: meguimtsop2026sciintbench
   title: 'SciIntBench: Measuring LLM Compliance with Research Integrity Norms Under
