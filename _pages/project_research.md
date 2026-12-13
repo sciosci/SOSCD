@@ -14,12 +14,14 @@ toc: true
 <ul class="funding-list">
 <li><time>2024–2027</time><div><h3>National Science Foundation</h3><p>The impact of socioeconomic diversity on science and innovation</p></div></li>
 <li><time>2024–2025</time><div><h3>Venture Partners at CU Boulder &amp; OEDIT Advanced Industries Program</h3><p>ReviewerZero.ai—An artificial intelligence technology suite to ensure research integrity in scientific publications</p></div></li>
-<li><time>2020–2024</time><div><h3>Sloan Foundation</h3><p>Does Government Funding Change What You Do? The Effects of Funding on the Direction and Impact of Academic Energy Research</p></div></li>
-<li><time>2019–2020</time><div><h3>Office of Research Integrity, DHHS</h3><p>Computational Research Integrity Conference (CRI-CON), conference grant</p></div></li>
-<li><time>2019–2020</time><div><h3>Office of Research Integrity, DHHS</h3><p>Human-centered automatic tracing, detection, and evaluation of image and data tampering</p></div></li>
+<li><time>2020–2023</time><div><h3>Sloan Foundation</h3><p>Does Government Funding Change What You Do? The Effects of Funding on the Direction and Impact of Academic Energy Research</p></div></li>
+<li><time>2021–2023</time><div><h3>Office of Research Integrity, DHHS</h3><p>Computational Research Integrity Conference (CRI-CON) 2023, conference grant</p></div></li>
+<li><time>2020–2022</time><div><h3>Office of Research Integrity, DHHS</h3><p>Large-scale high-quality labeled datasets and competitions to advance artificial intelligence for computational research integrity</p></div></li>
+<li><time>2019–2021</time><div><h3>Office of Research Integrity, DHHS</h3><p>Computational Research Integrity Conference (CRI-CON), conference grant</p></div></li>
+<li><time>2019–2021</time><div><h3>Office of Research Integrity, DHHS</h3><p>Human-centered automatic tracing, detection, and evaluation of image and data tampering</p></div></li>
 <li><time>2018–2020<br>(NCE)</time><div><h3>Office of Research Integrity, DHHS</h3><p>Methods and tools for scalable figure reuse detection with statistical certainty reporting</p></div></li>
-<li><time>2019–2021</time><div><h3>National Science Foundation</h3><p>Collaborative proposal: Social dynamics of knowledge transfer through scientific mentorship and publication</p></div></li>
-<li><time>2018–2021</time><div><h3>National Science Foundation</h3><p>Optimizing scientific peer review</p></div></li>
-<li><time>2016–2019</time><div><h3>National Science Foundation</h3><p>EAGER: Improving scientific innovation by linking funding and scholarly literature</p></div></li>
+<li><time>2019–2022</time><div><h3>National Science Foundation</h3><p>Collaborative proposal: Social dynamics of knowledge transfer through scientific mentorship and publication</p></div></li>
+<li><time>2018–2022</time><div><h3>National Science Foundation</h3><p>Optimizing scientific peer review</p></div></li>
+<li><time>2016–2018</time><div><h3>National Science Foundation</h3><p>EAGER: Improving scientific innovation by linking funding and scholarly literature</p></div></li>
 <li><time>2019–2022</time><div><h3>DARPA</h3><p>SCORE project (subcontractor)</p></div></li>
 </ul>
