@@ -1,6 +1,6 @@
 require 'bibtex'
 require 'yaml'
-require 'cgi'
+require 'cgi/escape'
 require_relative 'lib/publication_catalog'
 require_relative 'lib/research_publishing'
 
